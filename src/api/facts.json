@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": 123000000,
+    "interestingFact": "Japan has more elderly people than any other country, with over 28% of its population aged 65 or older."
+  },
+  {
+    "id": 2,
+    "countryName": "Brazil",
+    "capital": "Brasília",
+    "population": 217000000,
+    "interestingFact": "Brazil is home to the largest rainforest in the world — the Amazon Rainforest."
+  },
+  {
+    "id": 3,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": 39000000,
+    "interestingFact": "Canada has the longest coastline of any country in the world, stretching over 202,000 kilometers."
+  },
+  {
+    "id": 4,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": 1430000000,
+    "interestingFact": "India is the birthplace of four major world religions: Hinduism, Buddhism, Jainism, and Sikhism."
+  },
+  {
+    "id": 5,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": 27000000,
+    "interestingFact": "Australia is home to more kangaroos than people."
+  },
+  {
+    "id": 6,
+    "countryName": "Egypt",
+    "capital": "Cairo",
+    "population": 112000000,
+    "interestingFact": "The Great Pyramid of Giza is the only one of the Seven Wonders of the Ancient World still largely intact."
+  },
+  {
+    "id": 7,
+    "countryName": "Norway",
+    "capital": "Oslo",
+    "population": 5500000,
+    "interestingFact": "Norway was the first country in the world to ban deforestation."
+  },
+  {
+    "id": 8,
+    "countryName": "South Korea",
+    "capital": "Seoul",
+    "population": 52000000,
+    "interestingFact": "South Korea has the fastest average internet speed in the world."
+  },
+  {
+    "id": 9,
+    "countryName": "Mexico",
+    "capital": "Mexico City",
+    "population": 130000000,
+    "interestingFact": "Mexico introduced chocolate, chilies, and corn to the world."
+  },
+  {
+    "id": 10,
+    "countryName": "Iceland",
+    "capital": "Reykjavík",
+    "population": 400000,
+    "interestingFact": "Iceland does not have a standing army and is considered one of the most peaceful countries in the world."
+  }
+]
